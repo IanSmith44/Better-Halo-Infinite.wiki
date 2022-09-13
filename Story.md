@@ -1,0 +1,1 @@
+Mister Chef is mad. he's really mad. Why? Because he gets no **_Bitches_**. So he must use his Sex Gun to gun down all of the Sex Bots in order to get to Sexland and have Sex.
