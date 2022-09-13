@@ -1,0 +1,1 @@
+Mister Chef is a big nerd he has anger issues which is why he needs the sex gun, he also needs the sex gun to get _**Bitches**_!
